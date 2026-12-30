@@ -1,0 +1,16 @@
+# Secrets and local credentials (must stay outside repo)
+.env
+.env.*
+*keypair*.json
+*.pem
+*.key
+credentials
+
+# Local build, verification, and bundle outputs
+out/
+transcripts.tar.gz
+source.bundle
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
